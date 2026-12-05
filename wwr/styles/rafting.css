@@ -320,3 +320,158 @@ footer {
   background-color: var(--secondary-color);
   color: var(--accent1-color);
 }
+
+.cta-button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  background-color: var(--primary-color);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.cta-button:hover {
+  background-color: var(--secondary-color);
+  color: var(--accent1-color);
+}
+
+/* Home Layout: CTA + Newsletter & 2-Column Purpose Grid */
+.home-cta-newsletter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.cta-box,
+.newsletter-box {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--accent2-color);
+  border-radius: 8px;
+}
+
+.newsletter-box.contact-form {
+  margin-top: 0;
+}
+
+.newsletter-box form {
+  max-width: 100%;
+}
+
+.purpose-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 0.75rem;
+}
+
+.purpose-card {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--accent2-color);
+  border-radius: 8px;
+}
+
+.purpose-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+}
+
+.purpose-card h3 {
+  font-family: var(--heading-font);
+  color: var(--primary-color);
+  margin-bottom: 0.4rem;
+}
+
+.purpose-card p {
+  margin: 0;
+  padding: 0;
+}
+
+/* Trips Page: CTA Banner, 3-Column Trips & Table */
+.trips-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--accent2-color);
+  border-radius: 8px;
+}
+
+.trips-cta p {
+  margin: 0.25rem 0 0;
+  padding: 0;
+}
+
+.trips-showcase.adventures {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.trips-showcase img {
+  height: 160px;
+}
+
+.trips-showcase figcaption {
+  font-weight: bold;
+  font-size: 1rem;
+  color: var(--primary-color);
+  margin-top: 0.4rem;
+}
+
+.trips-showcase p {
+  margin: 0.25rem 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+.trips-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+}
+
+.trips-table caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  color: var(--accent1-color);
+  margin-bottom: 0.5rem;
+}
+
+.trips-table th {
+  background-color: var(--primary-color);
+  color: #fff;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--primary-color);
+}
+
+.trips-table td {
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--accent1-color);
+}
+
+.trips-table tbody tr:nth-child(even) {
+  background-color: #f4f8fb;
+}
+
+@media (max-width: 860px) {
+  .home-cta-newsletter,
+  .purpose-grid,
+  .trips-showcase.adventures {
+    grid-template-columns: 1fr;
+  }
+
+  .trips-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
